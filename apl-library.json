@@ -1,20 +1,20 @@
 {
-  "name": "parameter_decorators",
-  "package": "parameter-decorators",
-  "version": "1.0.0",
-  "title": "مكتبة parameter_decorators — مكتبة parameter_decorators للغة APL للغة APL",
-  "description": "مكتبة parameter_decorators للغة APL. كلمات عربية للغة APL تلف حزمة parameter_decorators.",
-  "entry": "parameter_decorators_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "parameter-decorators"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "parameter_decorators"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-parameter_decorators"
+ "name": "parameter_decorators",
+ "package": "parameter-decorators",
+ "version": "1.0.0",
+ "title": "مكتبة parameter_decorators للغة APL",
+ "description": "مكتبة parameter_decorators للغة APL. كلمات عربية للغة APL تلف حزمة parameter_decorators.",
+ "entry": "parameter_decorators_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "parameter-decorators"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "parameter_decorators"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-parameter_decorators"
 }
